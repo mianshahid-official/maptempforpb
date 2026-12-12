@@ -1,0 +1,9 @@
+{"characters":[
+ {"id":"naval_officer","role":"Royal Navy officer","skin":"light","head":"oval","hair":{"style":"short","color":"#6a4a2a"},"facial":{"style":"beard","color":"#6a4a2a"},
+  "garment":{"type":"uniform","color":"#14203f","accent":"#e6b830","shirt":"#ffffff","tie":"#14203f","trim":"gold","buttons":"double"},"headwear":{"type":"peaked_cap","color":"#ffffff","badge":"anchor"}},
+ {"id":"prime_minister","role":"head of government (generic, not a likeness)","skin":"pale","female":true,"head":"oval","hair":{"style":"side","color":"#c8b890"},
+  "garment":{"type":"suit","color":"#1f3f7a","shirt":"#f6f6f2","tie":"#c43b4a","trim":"silver"},"headwear":{"type":"none"}},
+ {"id":"general","role":"general","skin":"tan","head":"square","hair":{"style":"short"},"facial":{"style":"mustache"},"eyewear":"aviator",
+  "garment":{"type":"uniform","color":"#4a5a3a","shirt":"#e8e4d4","tie":"#2a2a2a","medals":true,"buttons":"double"},"headwear":{"type":"peaked_cap","color":"#4a5a3a","badge":"crest"}},
+ {"id":"village_elder","role":"village elder","skin":"brown","head":"round","hair":{"style":"none"},"facial":{"style":"goatee","color":"#bbbbbb"},
+  "garment":{"type":"robe","color":"#6a3a1a","accent":"#d9a93a","shirt":"#f0e6c8","trim":"gold","sash":"#8a1f2a"},"headwear":{"type":"turban","color":"#8a1f2a"}}]}

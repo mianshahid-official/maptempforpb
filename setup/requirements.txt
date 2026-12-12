@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+opencv-python-headless>=4.8
+pillow>=10.0
+soundfile>=0.12
+pocketsphinx>=5.0

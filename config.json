@@ -1,0 +1,13 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+16%",
+  "format": "16x9",
+  "fps": 30,
+  "ssaa": 1.0,
+  "crf": 17,
+  "plate_tier": "auto",
+  "plate_width": 4096,
+  "biome": "mixed",
+  "water": "temperate",
+  "tail": 1.0
+}

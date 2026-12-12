@@ -1,0 +1,33 @@
+# Videos & audio
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+
+# Archives
+*.zip
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.spec_resolved.json
+
+# Generated workspaces & outputs
+workspace/
+output/
+frames/
+frames_preview/
+preview_list.txt
+
+# Generated geodata (rebuilt by `node engine/geo/make_geojson.js` during install.bat)
+engine/geo/data/
+
+# Temp check images (keep engine assets tracked)
+check.jpg
+*_check*.png
+gdots_*.png
+raccoon_dusk.jpg
